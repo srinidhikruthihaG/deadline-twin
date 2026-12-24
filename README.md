@@ -204,5 +204,3 @@ To make your own copy, import this repository at [vercel.com/new](https://vercel
 
 ## Licence and credits
 The code is under AGPL-3.0 (see `LICENSE`), because the fire detector is built on YOLO11, which uses that licence. Data sources and their terms are in `NOTICE.md`. The hackathon's original data files and brief are not included.
-
-We used Claude, an AI assistant, to help build the app, train the models and write the documents.
