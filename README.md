@@ -6,6 +6,8 @@ Built for the HackHere hackathon, PS1: the main mission, **The Fireline**, and t
 
 **Team Enlit Tech**, Easwari Engineering College: Srinidhi Kruthiha G, Antony Gino J, Aishwarya Balaji, Vaishnavi S
 
+**Online demo: [deadline-twin.vercel.app](https://deadline-twin.vercel.app)**. The app itself runs offline; [see how to start it](#start-on-windows).
+
 [Evaluation criteria](#evaluation-criteria) · [The Fireline](#main-mission-the-fireline) · [The Blackout](#bonus-mission-the-blackout) · [Results](#results) · [What is new](#what-is-new) · [Check it yourself](#check-it-yourself) · [Limits](#limits) · [Executive summary (PDF)](docs/executive-summary.pdf) · [Technical documentation (PDF)](docs/technical-documentation.pdf)
 
 ![PS1 mission BLIND01 at step 42: the rebuilt fire, its forecast one hour ahead, the recommended fireline and the crew routes](docs/ps1-mission.png)
@@ -144,7 +146,7 @@ Retraining everything also needs `requirements-train.txt` (several GB). Run `tra
 On macOS or Linux, run `./start.sh`.
 
 ## Hosted copy
-The same app can also run on Vercel, so that it can be opened from a link. This copy is only a demo and needs internet. The app itself runs offline, as described above, and does not depend on it.
+The same app also runs on Vercel at [deadline-twin.vercel.app](https://deadline-twin.vercel.app). This copy is only a demo and needs internet. The app itself runs offline, as described above, and does not depend on it.
 
 - It uses the same models, data and calculations. `vercel_app.py` adds only what the hosting needs: it remembers your recent runs in browser cookies, so that approval and the PDF keep working.
 - Photos must be smaller than 4.5 MB, which is Vercel's limit. Offline, the limit is 15 MB.
