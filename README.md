@@ -143,6 +143,15 @@ Retraining everything also needs `requirements-train.txt` (several GB). Run `tra
 
 On macOS or Linux, run `./start.sh`.
 
+## Hosted copy
+The same app can also run on Vercel, so that it can be opened from a link. This copy is only a demo and needs internet. The app itself runs offline, as described above, and does not depend on it.
+
+- It uses the same models, data and calculations. `vercel_app.py` adds only what the hosting needs: it remembers your recent runs in browser cookies, so that approval and the PDF keep working.
+- Photos must be smaller than 4.5 MB, which is Vercel's limit. Offline, the limit is 15 MB.
+- The first page can take longer to open when nobody has used it for a while.
+
+To make your own copy, import this repository at [vercel.com/new](https://vercel.com/new) and press Deploy. No settings need changing.
+
 ## What each tab does
 | Tab | What you see |
 |---|---|
@@ -188,6 +197,7 @@ On macOS or Linux, run `./start.sh`.
 | `tests/` | 19 automatic tests |
 | `evaluation/` | Baseline comparison and preprocessing check, both written on 24 December 2026 |
 | `data/` | All datasets, explained in `data/DATASETS.md` |
+| `vercel_app.py`, `vercel.json`, `pyproject.toml`, `uv.lock`, `.python-version` | Only for the hosted copy; the offline app does not use them. Added on 24 December 2026 |
 | `docs/` | Executive summary, technical documentation, five-minute demo script (`DEMO.md`) and Antigravity prompts |
 
 ## Licence and credits
