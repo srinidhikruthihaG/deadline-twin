@@ -3,7 +3,7 @@
 Row counts exclude the header. Do not edit these files.
 
 ## mission_raw/ and mission_clean/ (synthetic PS1 benchmark)
-`mission_raw` is the supplied zip, unchanged. It is not in the public repository; participants can unzip their own copy there. `mission_clean` has these fixes:
+`mission_raw` is the supplied zip, unchanged. It is not in the public repository; participants can unzip their own copy there. `mission_clean` has the fixes below. `evaluation/rebuild_clean_data.py` repeats them from the supplied files and checks that every value matches.
 
 | File | Rows | Changes from raw |
 |---|---|---|
@@ -45,10 +45,12 @@ Algerian Forest Fires dataset, June-September 2012, two regions, `fire` = 1 or 0
 FireNET (MIT licence): 395 training images with 539 boxes, 87 validation images with 135 boxes, one class, `fire`. 20 exact duplicates removed. General fire scenes, not only forest, and no images without fire. Near-duplicates between train and validation were not checked.
 `data.yaml` uses a path relative to the project root. If Ultralytics looks elsewhere, set `path` to the full folder path.
 
-## models/pretrained/yolo11n.pt
-Ultralytics YOLO11 nano starting weights. Licence: AGPL-3.0, which matters if you publish or sell the app.
+## YOLO11n starting weights
+Ultralytics YOLO11 nano. The file is not in this repository; `training/train_yolo.py` downloads it. Licence: AGPL-3.0, which matters if you publish or sell the app.
 
-## Baselines measured on these files
+## Early baselines measured on these files
+These were measured before the app was built. The final test scores are in `models/*_metrics.json`.
+
 | Model | Test | Result |
 |---|---|---|
 | Spread transition, logistic | 5-fold, whole scenarios held out | AUC 0.832, Brier 0.116 |
@@ -58,7 +60,7 @@ Ultralytics YOLO11 nano starting weights. Licence: AGPL-3.0, which matters if yo
 | Wind direction, same model | Open-Meteo file | median error 34 degrees |
 | Spread simulator from TRUE CAL01 state | 5 checkpoints; settings chosen on the same data | Brier 0.016 (30 min), 0.022 (60 min) |
 
-YOLO was not trained for this kit, so there is no baseline for it.
+The fire photo model was trained later. Its scores are in `models/vision_metrics.json`.
 
 
 ## Optional downloads

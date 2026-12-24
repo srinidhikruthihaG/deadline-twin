@@ -1,0 +1,102 @@
+{
+ "1200 m/h, no_action": {
+  "burnt_ha": 1065.3,
+  "worst10_ha": 1339.7,
+  "saved_ha": 0.0,
+  "spread_stopped_pct": 0.2
+ },
+ "1200 m/h, simple": {
+  "burnt_ha": 1001.0,
+  "worst10_ha": 1253.7,
+  "saved_ha": 64.3,
+  "spread_stopped_pct": 0.2,
+  "line_ready_min": 112.7,
+  "cells_late": 4.1,
+  "line_in_time": 0.4,
+  "crews": 5.6,
+  "cells_built": 24.7,
+  "travel_km": 27.1,
+  "crew_hours": 7.3,
+  "rests": 0.0
+ },
+ "1200 m/h, simple_crews": {
+  "burnt_ha": 974.7,
+  "worst10_ha": 1242.0,
+  "saved_ha": 90.5,
+  "spread_stopped_pct": 0.2,
+  "line_ready_min": 110.9,
+  "cells_late": 5.8,
+  "line_in_time": 0.2,
+  "crews": 5.5,
+  "cells_built": 23.5,
+  "travel_km": 26.6,
+  "crew_hours": 7.1,
+  "rests": 0.1
+ },
+ "1200 m/h, optimised": {
+  "burnt_ha": 941.0,
+  "worst10_ha": 1182.8,
+  "saved_ha": 124.3,
+  "spread_stopped_pct": 0.2,
+  "line_ready_min": 86.7,
+  "cells_late": 0.0,
+  "line_in_time": 1.0,
+  "crews": 4.1,
+  "cells_built": 25.1,
+  "travel_km": 17.0,
+  "crew_hours": 5.3,
+  "rests": 0.3
+ },
+ "1200 m/h, cases where optimised burns less than simple": "19 of 19",
+ "1200 m/h, cases where optimised burns less than simple_crews": "19 of 19",
+ "342 m/h, no_action": {
+  "burnt_ha": 1065.3,
+  "worst10_ha": 1339.7,
+  "saved_ha": 0.0,
+  "spread_stopped_pct": 0.2
+ },
+ "342 m/h, simple": {
+  "burnt_ha": 1018.7,
+  "worst10_ha": 1289.3,
+  "saved_ha": 46.6,
+  "spread_stopped_pct": 0.2,
+  "line_ready_min": 166.2,
+  "cells_late": 9.8,
+  "line_in_time": 0.0,
+  "crews": 5.6,
+  "cells_built": 24.7,
+  "travel_km": 27.1,
+  "crew_hours": 12.5,
+  "rests": 0.0
+ },
+ "342 m/h, simple_crews": {
+  "burnt_ha": 1020.0,
+  "worst10_ha": 1281.7,
+  "saved_ha": 45.3,
+  "spread_stopped_pct": 0.2,
+  "line_ready_min": 150.4,
+  "cells_late": 3.3,
+  "line_in_time": 0.1,
+  "crews": 5.5,
+  "cells_built": 18.6,
+  "travel_km": 26.9,
+  "crew_hours": 10.8,
+  "rests": 0.0
+ },
+ "342 m/h, optimised": {
+  "burnt_ha": 1007.8,
+  "worst10_ha": 1260.5,
+  "saved_ha": 57.4,
+  "spread_stopped_pct": 0.2,
+  "line_ready_min": 134.7,
+  "cells_late": 0.0,
+  "line_in_time": 0.9,
+  "crews": 4.8,
+  "cells_built": 19.7,
+  "travel_km": 21.1,
+  "crew_hours": 9.8,
+  "rests": 0.0
+ },
+ "342 m/h, cases where optimised burns less than simple": "17 of 19",
+ "342 m/h, cases where optimised burns less than simple_crews": "19 of 19"
+}
