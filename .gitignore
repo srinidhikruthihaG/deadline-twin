@@ -1,0 +1,26 @@
+# Local environment and temporary files (start.bat and start.sh create these)
+.venv/
+.tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend packages. frontend/dist is kept on purpose, so the app runs without Node.js.
+node_modules/
+
+# Training downloads and results
+*.pt
+training/runs/
+
+# The hackathon's original files are not republished here
+data/mission_raw/
+
+# Secrets and local databases
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+
+.DS_Store
+Thumbs.db

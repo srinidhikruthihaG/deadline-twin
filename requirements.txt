@@ -1,0 +1,7 @@
+# Everything needed to USE the app (about 200 MB installed). No PyTorch, scikit-learn, pandas or Node.js.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+numpy>=1.26,<3
+pillow>=10.3,<14
+pyyaml>=6,<7
+reportlab>=4.2,<6

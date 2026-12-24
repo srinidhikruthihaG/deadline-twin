@@ -1,0 +1,30 @@
+{
+ "model": "Local particle filter + spread simulator",
+ "test": "CAL01, 5 checkpoints. Sensor model learned without the tested checkpoint; 6 filter settings were chosen on CAL01, so expect slightly worse on the blind scenarios",
+ "outputs": [
+  {
+   "output": "burning_now",
+   "brier": 0.0385,
+   "no_skill_brier": 0.0655,
+   "auc": 0.964
+  },
+  {
+   "output": "affected_now",
+   "brier": 0.0298,
+   "no_skill_brier": 0.2239,
+   "auc": 0.991
+  },
+  {
+   "output": "new_affected_3",
+   "brier": 0.0314,
+   "no_skill_brier": 0.0419,
+   "auc": 0.947
+  },
+  {
+   "output": "new_affected_6",
+   "brier": 0.0459,
+   "no_skill_brier": 0.0758,
+   "auc": 0.954
+  }
+ ]
+}

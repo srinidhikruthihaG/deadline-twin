@@ -1,0 +1,10 @@
+{
+ "model": "YOLO11n",
+ "test": "87 validation photos (also used for early stopping)",
+ "precision": 0.816,
+ "recall": 0.733,
+ "map50": 0.752,
+ "map50_95": 0.383,
+ "epochs_run": 40,
+ "minutes": 27.3
+}

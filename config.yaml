@@ -1,0 +1,17 @@
+# Every threshold and assumption in one place. Restart the app after a change.
+risk: {dryness_weight: 0.65, density_weight: 0.35}        # share of each in the fuel factor
+alert_levels: {Moderate: 25, High: 45, Extreme: 65}        # risk score 0-100 at which each level starts
+severity: {base: 0.4, intensity: 0.6, yellow: 10, orange: 35, red: 60}   # fire severity dots
+simulation:
+  runs: 150                  # simulated fires per forecast
+  horizon_steps: 24          # 10-minute steps (24 = 4 hours)
+  multiplier: [0.6, 1.05]    # range for the spread probability multiplier (from CAL01)
+  burn_steps: [5, 10]        # how long a cell burns, in steps (from CAL01)
+  wind_spread_ms: 1.5        # wind uncertainty between runs
+response:
+  cells_built_per_step: 2    # ASSUMPTION: the PS1 data has no line-building rate
+  min_slack_min: 10          # a line must be finished this long before the fire
+  compare_lines: 8           # candidates tested with full simulations
+  compare_runs: 80
+  worst_case_weight: 0.5     # weight of the worst 10 percent of outcomes
+verification: {min_sources: 2, direction_deg: 45, min_density: 0.3, min_burnable: 0.7, photo_confidence: 0.4}

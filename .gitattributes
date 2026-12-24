@@ -1,0 +1,2 @@
+# Store every file exactly as it is, so start.bat keeps Windows line endings and start.sh keeps Unix ones.
+* -text

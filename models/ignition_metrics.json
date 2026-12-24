@@ -1,0 +1,23 @@
+{
+ "model": "Random forest",
+ "rows": 243,
+ "test": "trained on one Algerian region, tested on the other",
+ "results": {
+  "Bejaia to Sidi-Bel Abbes": {
+   "auc": 0.934,
+   "accuracy": 0.851
+  },
+  "Sidi-Bel Abbes to Bejaia": {
+   "auc": 0.918,
+   "accuracy": 0.828
+  }
+ },
+ "auc": 0.926,
+ "accuracy": 0.839,
+ "inputs": [
+  "temp_c",
+  "humidity_pct",
+  "wind_speed_ms",
+  "rain_mm"
+ ]
+}

@@ -1,0 +1,6 @@
+# run training from the project root
+path: data/fire_images_yolo
+train: images/train
+val: images/val
+names:
+  0: fire

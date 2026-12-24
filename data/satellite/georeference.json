@@ -1,0 +1,45 @@
+{
+ "scene": "S2B_43PFN_20260303_0_L2A",
+ "acquired": "2026-03-03",
+ "crs": "EPSG:32643",
+ "utm_bounds": [
+  665800,
+  1277400,
+  672200,
+  1283800
+ ],
+ "corners_lonlat_SW_SE_NE_NW": [
+  [
+   76.520437,
+   11.551493
+  ],
+  [
+   76.579112,
+   11.55118
+  ],
+  [
+   76.579437,
+   11.609037
+  ],
+  [
+   76.52075,
+   11.609352
+  ]
+ ],
+ "leaflet_bounds": [
+  [
+   11.55118,
+   76.520437
+  ],
+  [
+   11.609352,
+   76.579437
+  ]
+ ],
+ "image_px": 1280,
+ "metres_per_px": 5,
+ "native_resolution_m": 10,
+ "image_row_0": "north",
+ "csv_row_0": "south",
+ "attribution": "Contains modified Copernicus Sentinel data 2026"
+}

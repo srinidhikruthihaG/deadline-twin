@@ -1,0 +1,15 @@
+{
+ "model": "Random forest",
+ "rows": 11688,
+ "test": "synthetic 2025, not used in training",
+ "median_error_deg": 20.0,
+ "open_meteo_median_error_deg": 33.6,
+ "inputs": [
+  "month",
+  "hour",
+  "temp_c",
+  "humidity_pct",
+  "pressure_hpa",
+  "rain_mm"
+ ]
+}

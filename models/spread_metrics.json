@@ -1,0 +1,14 @@
+{
+ "model": "Logistic regression",
+ "rows": 12000,
+ "test": "5-fold, whole historical scenarios held out",
+ "auc": 0.832,
+ "brier": 0.116,
+ "inputs": [
+  "fuel_density",
+  "moisture",
+  "slope_deg",
+  "wind_toward_target_ms",
+  "distance_m"
+ ]
+}

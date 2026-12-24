@@ -1,0 +1,2 @@
+# Optional: photo and video fire detection
+onnxruntime>=1.18,<2
